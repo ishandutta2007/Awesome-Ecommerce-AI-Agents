@@ -82,7 +82,9 @@ Unlike basic chatbots, these agents handle:
 - **[Phidata](https://github.com/phidatahq/phidata)** 🐘  
   Add memory, tools, and knowledge to your commerce agents.
 - **[Stall](https://github.com/bloriner/stall)** 🏪
-    Open-source MCP-native storefront kit ("WooCommerce for the agent economy") with a listing firewall against prompt-injection attacks via product listings.
+    Open-source MCP-native storefront kit
+- **[IncoDesk MCP Server & ChinaBrandPath Workbench](https://github.com/yinghang815-create/incodesk-mcp)** 📦
+  Open-source MCP server and local-first workstation ([incodesk.com](https://incodesk.com/)) paired with 18 free browser importer calculators ([tools.chinabrandpath.com](https://tools.chinabrandpath.com/)): 18-digit China USCC supplier verification, WCO HS6 tariff lookup, and DDP/CIF/FOB landed-cost math. ("WooCommerce for the agent economy") with a listing firewall against prompt-injection attacks via product listings.
 
 ---
 
