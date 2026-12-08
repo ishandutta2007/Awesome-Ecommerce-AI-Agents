@@ -84,6 +84,9 @@ Unlike basic chatbots, these agents handle:
 - **[Stall](https://github.com/bloriner/stall)** 🏪
     Open-source MCP-native storefront kit ("WooCommerce for the agent economy") with a listing firewall against prompt-injection attacks via product listings.
 
+- **[IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp)** 💳  
+  MIT-licensed MCP servers (`https://imbawallet.com/mcp/docs` keyless + `https://imbawallet.com/mcp/spend` Ed25519 prepaid) and OpenAPI 3.0.3 giving e-commerce and travel AI agents spend-capped 3-D Secure virtual Visa/Mastercard cards, 150+ country travel eSIMs, and 20,000+ digital gift cards with zero crypto-withdrawal endpoints.
+
 ---
 
 ## 🛠️ How to Contribute
