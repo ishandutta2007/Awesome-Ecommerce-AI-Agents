@@ -60,6 +60,7 @@ Unlike basic chatbots, these agents handle:
 | **[Alhena AI](https://alhena.ai/)** | High-accuracy shopping assistant (Zero hallucinations). | ~$239/mo | 25 conv./mo | $12M |
 | **[Rep AI](https://hellorep.ai/)** | Sales-focused AI agent that rescues carts. | $10/mo | Free (Limited) | $10M |
 | **[StoreClaw](https://storeclaw.com/)** | Autonomous agent for store ops, support, and growth. | ~$5 - $20/mo | 5k credits/mo | Seed |
+| **[MartLLM](https://martllm.com)** | Product shots and five-second product clips from a product image or prompt, as an API and MCP tools. | ~$0.01 per image, ~$0.05 per 5s clip (quoted before each call) | No free tier | Independent |
 
 ---
 
